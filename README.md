@@ -40,7 +40,7 @@ O tamanho da grade pode ser alterado dinamicamente, e a cor do desenho pode ser 
 
 ## 📷 Preview
 
-![Preview do projeto](./src/images/preview.png)
+![Preview do projeto](src/images/preview.png)
 
 ---
 
