@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="html, css, JavaScript">
+    <meta name="description" content="The Odin Project Etch a Sketch">
+    <meta name="author" content="Ana Clarissi">
+
+    <title>Etch a Sketch</title>
+
+    <link rel="stylesheet" href="src/css/style.css">
+
+</head>
+<body>
+
+    <main>
+
+        <article class="menu menu-buttons">
+
+            <label for="square-quantity">Enter the grid quantity</label>
+
+            <input type="number" name="square-quantity" id="square-quantity" min="8" max="64" placeholder="Ex: 16">
+
+            <button type="submit" class="btn-add-quantity">Add quantity</button>
+
+            <button type="reset" class="btn-reset">Reset</button>
+
+        </article>
+
+        <div class="container">
+        
+        </div>
+
+        <article class="menu menu-color">
+
+            <label for="square-color">Enter the color</label>
+
+            <input type="color" name="square-color" id="square-color">
+
+        </article>
+ 
+
+    </main>
+
+    <script src="src/js/script.js"></script>
+    
+</body>
+</html>
